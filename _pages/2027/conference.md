@@ -7,7 +7,7 @@ toc_icon: "cog"
 toc_sticky: true
 ---
 
-## August 17-22, 2027 - Kyoto, Japan
+## August 18-19, 2027 - Kyoto, Japan
 
 The International Conference on Spoken Language Translation (IWSLT) is an annual scientific conference, associated with shared tasks on spoken language translation, where both scientific papers and system descriptions are presented.
 
@@ -54,7 +54,7 @@ The following tasks will follow [the usual schedule](#shared-task-dates):
 
 **Low Resource Translation**
 
-- [TBD](/2027/low-resource)
+- [Low-resource](/2027/low-resource)
 
 **Other tasks**
 
@@ -86,7 +86,7 @@ The preliminary timeline is below and may be subject to minor changes.
 | May 7                                 | System paper submission deadline        |
 | Jun 7                                 | Notification of acceptance              |
 | Jun 21                                | Camera ready deadline                   |
-| Aug 17-18                             | IWSLT conference                        |
+| Aug 18-19                             | IWSLT conference                        |
 
 
 **Note:** All deadlines are 11:59PM UTC-12:00.
