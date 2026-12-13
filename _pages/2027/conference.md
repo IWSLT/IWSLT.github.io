@@ -96,14 +96,15 @@ The preliminary timeline is below and may be subject to minor changes.
 IWSLT welcomes [sponsorships and donations](/2027/sponsors)!
 
 ## Organizers
-- Marcello Federico, Amazon, Spain (Conference co-Chair)
+- Marcello Federico,Italy (Conference co-Chair)
 - Alex Waibel, CMU, USA (Conference co-Chair)
 - Antonios Anastasopoulos, George Mason University, USA (Program co-Chair)
 - Matteo Negri, FBK, Italy (Program Co-Chair)
 - Luisa Bentivogli, FBK, Italy (Logistics Chair)
 - Marco Gaido, FBK, Italy (Website Chair)
 - Jan Niehues, KIT, Germany (Evaluation Chair)
-- Atul Kr. Ojha, University of Galway, Ireland (Publicity Chair)
+- Atul Kr. Ojha, University of Galway, Ireland (Publicity co-Chair)
+- Sakriani Sakti, NAIST, Japan (Publicity co-Chair)
 - Elizabeth Salesky, Google, USA (Publication Chair)
 - Sebastian Stüker, Zoom, Germany (Sponsorship Chair)
   
