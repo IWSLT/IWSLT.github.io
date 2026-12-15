@@ -130,9 +130,9 @@ The preliminary timeline is below and may be subject to minor changes.
 | Apr 21, 2027    | Test set release (evaluation period)         |
 | Apr 30, 2027    | System submission deadline                   |
 | May 7, 2027     | System paper submission deadline             |
-| Jun 7, 2027     | Notification of acceptance                   |
-| Jun 21, 2027    | Camera ready deadline                        |
-| Aug 17-18, 2027 | IWSLT conference                             |
+| Jul 7, 2027     | Notification of acceptance                   |
+| Jul 18, 2027    | Camera ready deadline                        |
+| Aug 18-19, 2027 | IWSLT conference                             |
 
 **Note:** All deadlines are 11:59PM UTC-12:00.
 

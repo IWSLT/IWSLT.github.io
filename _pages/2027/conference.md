@@ -68,12 +68,12 @@ The preliminary timeline is below and may be subject to minor changes.
 
 ### Scientific Papers
 
-| Date         | Milestone                            |
-|--------------|--------------------------------------|
-| March 15     | Scientific paper submission deadline |
-| Jun 7        | Notification of acceptance           |
-| Jun 21       | Camera ready deadline                |
-| Aug 17-18    | IWSLT conference                     |
+| Date         | Milestone                                                                      |
+|--------------|--------------------------------------------------------------------------------|
+| Apr 15       | Scientific paper submission deadline (Jun 14: ARR pre-reviewed paper deadline) |
+| Jul 7        | Notification of acceptance                                                     |
+| Jul 18       | Camera ready deadline                                                          |
+| Aug 18-19    | IWSLT conference                                                               |
 
 ### Shared Tasks
 {: #shared-task-dates}
@@ -82,10 +82,10 @@ The preliminary timeline is below and may be subject to minor changes.
 |---------------------------------------|-----------------------------------------|
 | Jan 1                                 | Release of shared task training and dev data |
 | Mar 20 (for metrics: Apr 21)          | Test set release (evaluation period)    |
-| Apr 4 (for metrics: Apr 30)           | System submission deadline              |
+| Apr 3 (for metrics: Apr 30)           | System submission deadline              |
 | May 7                                 | System paper submission deadline        |
-| Jun 7                                 | Notification of acceptance              |
-| Jun 21                                | Camera ready deadline                   |
+| Jul 7                                 | Notification of acceptance              |
+| Jul 18                                | Camera ready deadline                   |
 | Aug 18-19                             | IWSLT conference                        |
 
 
